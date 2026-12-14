@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Базовые стили страницы и фокус */
+@layer base {
+  html {
+    @apply max-w-[100vw] overflow-x-clip bg-page text-white antialiased;
+  }
+
+  body {
+    @apply min-h-screen min-w-0 max-w-[100vw] overflow-x-clip bg-page font-sans text-white;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-page;
+  }
+
+  [data-accordion-trigger][aria-expanded='true'] > svg {
+    @apply rotate-180;
+  }
+
+  @media (max-width: 1023px) {
+    html {
+      font-size: 14px;
+    }
+  }
+}
+
+/* Блоки которым не хватает только утилит Tailwind */
+@layer components {
+  .site-footer {
+    background-color: #2b2b2b;
+    background-image: url('../images/footer/mobile-bg.svg');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+  }
+
+  @media (min-width: 1024px) {
+    .site-footer {
+      background-image: url('../images/footer/desktop-bg.svg');
+      background-position: center bottom;
+    }
+  }
+
+  /* Hero: машина строго по центру контейнера */
+  .hero-car-wrap {
+    isolation: isolate;
+  }
+
+  .hero-car-img {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 1;
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: contain;
+  }
+
+  /* Hero: одинаковая высота ячеек характеристик */
+  .hero-spec-grid {
+    grid-auto-rows: 1fr;
+  }
+
+  .hero-spec-cell svg {
+    @apply size-7 shrink-0 lg:size-8;
+  }
+
+  @media (max-width: 1023px) {
+    .hero-spec-text dt,
+    .hero-spec-text dd {
+      font-size: clamp(0.625rem, 2.5vw, 0.8125rem);
+      line-height: 1.2;
+    }
+  }
+
+  /* Perks: горизонтальный скролл на узком экране */
+  @media (max-width: 1023px) {
+    #credit {
+      overflow-x: clip;
+      max-width: 100%;
+    }
+
+    .perks-scroll {
+      display: flex;
+      gap: 0.75rem;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+      overscroll-behavior-x: contain;
+      -webkit-overflow-scrolling: touch;
+      touch-action: pan-x pinch-zoom;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: 0.25rem;
+      padding-bottom: 0.25rem;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .perks-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .perks-scroll-item {
+      flex: 0 0 82%;
+      max-width: 18rem;
+      min-width: 0;
+      scroll-snap-align: start;
+    }
+  }
+
+  .banks-marquee {
+    contain: paint;
+  }
+
+  .banks-marquee-track {
+    animation: banks-marquee 50s linear infinite;
+    width: max-content;
+    will-change: transform;
+  }
+
+  .banks-marquee:hover .banks-marquee-track {
+    animation-play-state: paused;
+  }
+
+  .bank-logo-item {
+    @apply flex shrink-0 items-center justify-center rounded-xl bg-surface p-5 min-h-20;
+  }
+
+  /* Perks: индикатор выбора программы */
+  .perk-toggle {
+    position: relative;
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 9999px;
+    border: 2px solid rgb(87 163 141 / 40%);
+    background: rgb(87 163 141 / 15%);
+    transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  @media (min-width: 1024px) {
+    .perk-toggle {
+      width: 2.5rem;
+      height: 2.5rem;
+    }
+  }
+
+  .peer:checked ~ .perk-toggle {
+    border-color: #53a089;
+    background: rgb(87 163 141 / 35%);
+    box-shadow: 0 0 0 0.35rem rgb(87 163 141 / 22%);
+  }
+
+  @media (min-width: 1024px) {
+    .peer:checked ~ .perk-toggle {
+      box-shadow: 0 0 0 0.5rem rgb(87 163 141 / 22%);
+    }
+  }
+
+  .peer:checked ~ .perk-toggle::after {
+    content: '';
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 9999px;
+    background: #53a089;
+  }
+
+  @media (min-width: 1024px) {
+    .peer:checked ~ .perk-toggle::after {
+      width: 1.125rem;
+      height: 1.125rem;
+    }
+  }
+
+  .peer:focus-visible ~ .perk-toggle {
+    @apply ring-2 ring-accent ring-offset-2 ring-offset-surface;
+  }
+
+}
+
+@keyframes banks-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}

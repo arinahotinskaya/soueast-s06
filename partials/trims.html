@@ -1,0 +1,189 @@
+<!-- Trims и specs: вкладки комплектаций -->
+    <section aria-label="Комплектации и характеристики" class="mt-8 lg:mt-[71px]">
+      <div role="tablist" aria-label="Раздел модели" class="grid grid-cols-2 gap-3 lg:gap-6">
+        <button type="button" role="tab" id="tab-trims" aria-selected="true" aria-controls="panel-trims" class="min-h-[50px] rounded-lg bg-surface px-3 py-4 text-xs font-medium transition-colors hover:bg-accent/30 aria-selected:bg-accent/40 sm:text-sm lg:px-5 lg:text-2xl lg:leading-7">Комплектации</button>
+        <button type="button" role="tab" id="tab-specs" aria-selected="false" tabindex="-1" aria-controls="panel-specs" class="min-h-[50px] rounded-lg bg-surface px-3 py-4 text-xs font-medium transition-colors hover:bg-accent/30 aria-selected:bg-accent/40 sm:text-sm lg:px-5 lg:text-2xl lg:leading-7">Характеристики</button>
+      </div>
+
+      <!-- Trims -->
+      <div id="panel-trims" role="tabpanel" aria-labelledby="tab-trims" tabindex="0" class="mt-4 lg:mt-6">
+        <div class="rounded-xl bg-surface rounded-2xl p-3 lg:rounded-[20px] lg:p-5">
+          <h2>
+            <button type="button" data-accordion-trigger aria-expanded="true" aria-controls="engine-trims" class="flex min-h-11 w-full items-center justify-between gap-4 text-left">
+              <span class="flex flex-col gap-2 lg:gap-3">
+                <span class="text-sm font-bold leading-5 text-accent-btn sm:text-base lg:text-2xl lg:font-medium lg:leading-7 lg:text-white">2,0 л (231 л.с.) 8AT</span>
+                <span class="text-xs font-normal text-white sm:text-sm lg:text-muted">4 комплектации • от 5 249 999 ₽</span>
+              </span>
+              <svg class="size-6 shrink-0 transition-transform lg:size-[34px]" aria-hidden="true"><use href="#i-caret"/></svg>
+            </button>
+          </h2>
+
+          <div id="engine-trims">
+            <div class="mt-4 flex flex-col gap-4 lg:mt-5 lg:gap-5">
+            <!-- GX -->
+            <article class="rounded-xl bg-row p-3 lg:px-3 lg:py-2">
+              <div class="flex flex-col gap-4 lg:grid lg:grid-cols-[213px_1fr_256px] lg:items-center lg:gap-[87px] lg:gap-x-[40px]">
+                <h3>
+                  <button type="button" data-accordion-trigger data-accordion-group="trim" aria-expanded="false" aria-controls="trim-gx" class="flex min-h-11 w-full items-center justify-between gap-2 text-left text-base font-medium lg:text-xl lg:text-white/70">
+                    GX
+                    <svg class="size-5 shrink-0 transition-transform" aria-hidden="true"><use href="#i-caret"/></svg>
+                  </button>
+                </h3>
+                <p class="grid grid-cols-2 items-center gap-y-3 lg:grid-cols-3 lg:text-xl lg:leading-7">
+                  <s class="text-base text-white/70 lg:text-xl"><span class="sr-only">Старая цена: </span>6 749 999 ₽</s>
+                  <span class="text-lg font-medium text-accent lg:text-center lg:text-xl lg:font-normal"><span class="sr-only">Цена: </span>от 5 549 999 ₽</span>
+                  <span class="col-span-2 text-sm font-semibold lg:col-span-1 lg:text-right lg:text-xl lg:font-normal">от 46 250 ₽/мес.</span>
+                </p>
+                <a href="#lead" class="inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-accent-btn px-6 py-3 text-base font-semibold text-white transition hover:brightness-110 active:brightness-95 !min-h-11 lg:!py-2 lg:!text-[17px]"><span class="lg:hidden">Купить в кредит</span><span class="hidden lg:inline">В кредит</span></a>
+              </div>
+              <div id="trim-gx" hidden class="mt-3 text-sm text-white/70">Состав комплектации уточняйте у менеджера.</div>
+            </article>
+
+            <!-- Lounge -->
+            <article class="rounded-xl bg-row p-3 lg:px-3 lg:py-2">
+              <div class="flex flex-col gap-4 lg:grid lg:grid-cols-[213px_1fr_256px] lg:items-center lg:gap-x-[40px]">
+                <h3>
+                  <button type="button" data-accordion-trigger data-accordion-group="trim" aria-expanded="false" aria-controls="trim-lounge" class="flex min-h-11 w-full items-center justify-between gap-2 text-left text-base font-medium lg:text-xl lg:text-white/70">
+                    Лаунж (4 места)
+                    <svg class="size-5 shrink-0 transition-transform" aria-hidden="true"><use href="#i-caret"/></svg>
+                  </button>
+                </h3>
+                <p class="grid grid-cols-2 items-center gap-y-3 lg:grid-cols-3 lg:text-xl lg:leading-7">
+                  <s class="text-base text-white/70 lg:text-xl"><span class="sr-only">Старая цена: </span>6 749 999 ₽</s>
+                  <span class="text-lg font-medium text-accent lg:text-center lg:text-xl lg:font-normal"><span class="sr-only">Цена: </span>от 5 549 999 ₽</span>
+                  <span class="col-span-2 text-sm font-semibold lg:col-span-1 lg:text-right lg:text-xl lg:font-normal">от 46 250 ₽/мес.</span>
+                </p>
+                <a href="#lead" class="inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-accent-btn px-6 py-3 text-base font-semibold text-white transition hover:brightness-110 active:brightness-95 !min-h-11 lg:!py-2 lg:!text-[17px]"><span class="lg:hidden">Купить в кредит</span><span class="hidden lg:inline">В кредит</span></a>
+              </div>
+              <div id="trim-lounge" hidden class="mt-3 text-sm text-white/70">Состав комплектации уточняйте у менеджера.</div>
+            </article>
+
+            <!-- GT (expanded) -->
+            <article class="rounded-xl bg-row p-3 lg:px-3 lg:py-2">
+              <div class="flex flex-col gap-4 lg:grid lg:grid-cols-[213px_1fr_256px] lg:items-center lg:gap-x-[40px]">
+                <h3>
+                  <button type="button" data-accordion-trigger data-accordion-group="trim" aria-expanded="true" aria-controls="trim-gt" class="flex min-h-11 w-full items-center justify-between gap-2 text-left text-base font-bold lg:text-xl lg:font-semibold lg:text-white/70">
+                    GT
+                    <svg class="size-5 shrink-0 transition-transform" aria-hidden="true"><use href="#i-caret"/></svg>
+                  </button>
+                </h3>
+                <p class="grid grid-cols-2 items-center gap-y-3 lg:grid-cols-3 lg:text-xl lg:leading-7">
+                  <s class="text-base text-white/70 lg:text-xl"><span class="sr-only">Старая цена: </span>6 749 999 ₽</s>
+                  <span class="text-lg font-medium text-accent lg:text-center lg:text-xl lg:font-normal"><span class="sr-only">Цена: </span>от 5 549 999 ₽</span>
+                  <span class="col-span-2 text-sm font-semibold lg:col-span-1 lg:text-right lg:text-xl lg:font-normal">от 46 250 ₽/мес.</span>
+                </p>
+                <a href="#lead" class="inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-accent-btn px-6 py-3 text-base font-semibold text-white transition hover:brightness-110 active:brightness-95 !min-h-11 lg:!py-2 lg:!text-[17px]"><span class="lg:hidden">Купить в кредит</span><span class="hidden lg:inline">В кредит</span></a>
+              </div>
+
+              <div id="trim-gt" class="mt-6 lg:mt-3 lg:px-0">
+                <h4 class="text-base font-medium leading-[22px]">Оснащение комплектации «GT»</h4>
+                <div class="mt-4 grid gap-6 lg:mt-6 lg:grid-cols-3 lg:gap-x-[150px] lg:gap-y-8">
+                  <section class="text-xs">
+                    <h5 class="font-semibold leading-4">Интерьер</h5>
+                    <ul class="mt-5 font-medium leading-4 [&>li]:before:content-['•']">
+                      <li>7 мест</li>
+                      <li>Рулевое колесо с обогревом</li>
+                      <li>Датчики PM2,5</li>
+                      <li>Атмосферная смарт-подсветка салона</li>
+                      <li>Электрическая регулировка сиденья пассажира в 4 направлениях</li>
+                      <li>Салонное зеркало заднего вида с автоматическим затемнением</li>
+                    </ul>
+                  </section>
+                  <section class="text-xs">
+                    <h5 class="font-semibold leading-4">Экстерьер</h5>
+                    <ul class="mt-5 font-medium leading-4 [&>li]:before:content-['•']">
+                      <li>Шины 225/55 R18</li>
+                      <li>Светодиодные дневные ходовые огни</li>
+                      <li>Лобовое стекло с подогревом и звукоизоляцией</li>
+                      <li>Заднее стекло с подогревом</li>
+                      <li>Тонированные стекла второго и третьего рядов</li>
+                      <li>Секционная панорамная крыша</li>
+                      <li>Сдвижные двери с электроприводом</li>
+                    </ul>
+                  </section>
+                  <section class="text-xs">
+                    <h5 class="font-semibold leading-4">Освещение</h5>
+                    <ul class="mt-5 font-medium leading-4 [&>li]:before:content-['•']">
+                      <li>Светодиодные фары (регулировка высоты + сигнализация о включенных фарах + функция «Проводи меня домой»)</li>
+                      <li>Головное освещение с функцией приветствия + система адаптивного управления дальним светом фар (ADB)</li>
+                    </ul>
+                  </section>
+                  <section class="text-xs">
+                    <h5 class="font-semibold leading-4">Комфорт</h5>
+                    <ul class="mt-5 font-medium leading-4 [&>li]:before:content-['•']">
+                      <li>Боковые зеркала с функцией складывания и подогревом</li>
+                      <li>Датчик дождя</li>
+                      <li>Трехзонная система климат-контроля</li>
+                      <li>Электрический стояночный тормоз (EPB) с функцией автоматического удержания (Auto Hold)</li>
+                      <li>Ассистент удержания в полосе (LKA)</li>
+                      <li>Память положения боковых зеркал заднего вида + наклон боковых зеркал заднего вида при включении заднего хода</li>
+                      <li>Электропривод двери багажника с бесконтактным доступом</li>
+                      <li>Подстаканник в центральном подлокотнике переднего ряда с функцией подогрева и охлаждения</li>
+                    </ul>
+                  </section>
+                  <!-- Present in the desktop layout only -->
+                  <section class="hidden text-xs lg:block">
+                    <h5 class="font-semibold leading-4">Экстерьер</h5>
+                    <ul class="mt-5 font-medium leading-4 [&>li]:before:content-['•']">
+                      <li>Сиденье водителя с вентиляцией и подогревом</li>
+                      <li>Сиденье переднего пассажира с вентиляцией и подогревом</li>
+                      <li>Сиденья второго ряда с вентиляцией, подогревом и функцией массажа</li>
+                      <li>Ручная регулировка сидений второго ряда в 2 направлениях (вперед и назад)</li>
+                      <li>Электропривод регулировки спинки сидений в 2 направлениях</li>
+                      <li>Электропривод регулировки подножки в 2 направлениях</li>
+                      <li>Сиденья третьего ряда с ручной регулировкой в 4 направлениях</li>
+                      <li>Подголовники передних сидений с ручной регулировкой в 2 направлениях</li>
+                      <li>Подголовники сидений второго ряда с ручной регулировкой в 4 направлениях</li>
+                      <li>Подголовники сидений третьего ряда с ручной регулировкой в 2 направлениях</li>
+                      <li>Сиденья третьего ряда, складывающиеся в соотношении 40/60</li>
+                      <li>Подножки второго ряда с подсветкой и функцией приветствия</li>
+                      <li>Электропривод регулировки сиденья водителя в 12 направлениях</li>
+                      <li>Память положения сиденья водителя (с функцией комфортного доступа)</li>
+                      <li>Центральный подлокотник для сидений третьего ряда</li>
+                      <li>Сиденья третьего ряда с креплением для детского сиденья ISOFIX (1 шт.)</li>
+                    </ul>
+                  </section>
+                  <section class="hidden text-xs lg:block">
+                    <h5 class="font-semibold leading-4">Освещение</h5>
+                    <ul class="mt-5 font-medium leading-4 [&>li]:before:content-['•']">
+                      <li>Светодиодные фары (регулировка высоты + сигнализация о включенных фарах + функция «Проводи меня домой»)</li>
+                      <li>Головное освещение с функцией приветствия + система адаптивного управления дальним светом фар (ADB)</li>
+                    </ul>
+                  </section>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specs -->
+      <div id="panel-specs" role="tabpanel" aria-labelledby="tab-specs" tabindex="0" hidden class="mt-4 lg:mt-6">
+        <table class="w-full border-collapse text-left text-sm lg:text-base">
+          <caption class="sr-only">Технические характеристики SOUEAST S06</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="py-2 pr-4 text-sm font-semibold lg:text-base">Характеристика</th>
+              <td class="py-2 text-right text-sm font-medium lg:text-base"><span class="sr-only">Значение: </span>2,0 л (231 л.с.) 8AT</td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Длина</th><td class="py-2 text-right">5212</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Ширина</th><td class="py-2 text-right">1893</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Высота</th><td class="py-2 text-right">1823</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Колесная база, мм</th><td class="py-2 text-right">3070</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Передняя колея колес, мм</th><td class="py-2 text-right">1628</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Задняя колея колес, мм</th><td class="py-2 text-right">1638</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Минимальный объем багажного отделения, л</th><td class="py-2 text-right">516</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Объем топливного бака, л</th><td class="py-2 text-right">65</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Передняя подвеска</th><td class="py-2 text-right">Независимая, типа McPherson</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Задняя подвеска</th><td class="py-2 text-right">Многорычажная</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Объем двигателя, л</th><td class="py-2 text-right">2</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Рабочий объем двигателя, см3</th><td class="py-2 text-right">1991</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Тип двигателя</th><td class="py-2 text-right">Бензин</td></tr>
+            <tr class="border-t border-white/20"><th scope="row" class="py-2 pr-4 font-normal">Коробка передач</th><td class="py-2 text-right">Автоматическая</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>

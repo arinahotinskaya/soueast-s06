@@ -1,0 +1,50 @@
+<!-- Perks: автокредит, госпрограмма, Trade-In -->
+    <section id="credit" aria-label="Выгода при покупке" class="mt-6 min-w-0 max-w-full overflow-x-clip">
+      <fieldset class="min-w-0 max-w-full border-0 p-0">
+        <legend class="sr-only">Выберите одну или несколько программ выгоды</legend>
+        <div
+          class="perks-scroll lg:grid lg:grid-cols-3 lg:gap-4 lg:overflow-visible"
+          role="region"
+          aria-label="Программы выгоды, пролистывайте горизонтально"
+        >
+          <label class="perks-scroll-item flex cursor-pointer snap-start items-center gap-3 rounded-xl bg-surface px-3 py-1 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent lg:min-h-[71px] lg:gap-4">
+            <span class="relative size-[49px] shrink-0 lg:size-[70px]">
+              <img src="assets/images/perks/perk-credit.svg" alt="" width="70" height="64" class="size-full rounded-md object-cover">
+              <svg class="absolute -bottom-1 right-0 size-3 text-white lg:size-4" aria-hidden="true"><use href="#i-case"/></svg>
+            </span>
+            <span class="flex min-w-0 flex-1 items-center justify-between gap-2">
+              <span class="flex flex-col gap-1.5 text-xs sm:text-sm lg:text-xl">
+                <span>Автокредит</span>
+                <span class="font-medium lg:text-xl lg:leading-7">- 116 100 ₽</span>
+              </span>
+              <input type="checkbox" name="perk" value="credit" class="peer sr-only" tabindex="-1" checked>
+              <span class="perk-toggle" aria-hidden="true"></span>
+            </span>
+          </label>
+
+          <label class="perks-scroll-item flex cursor-pointer snap-start items-center gap-3 rounded-xl bg-surface px-3 py-1 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent lg:min-h-[71px] lg:gap-4">
+            <img src="assets/images/perks/perk-gov.svg" alt="" width="57" height="62" class="size-[43px] shrink-0 rounded-md object-cover lg:h-[62px] lg:w-[57px]">
+            <span class="flex min-w-0 flex-1 items-center justify-between gap-2">
+              <span class="flex flex-col gap-1.5 text-xs sm:text-sm lg:text-xl">
+                <span>Госпрограмма</span>
+                <span class="font-medium lg:text-xl lg:leading-7">- 116 100 ₽</span>
+              </span>
+              <input type="checkbox" name="perk" value="gov" class="peer sr-only" tabindex="-1">
+              <span class="perk-toggle" aria-hidden="true"></span>
+            </span>
+          </label>
+
+          <label class="perks-scroll-item flex cursor-pointer snap-start items-center gap-3 rounded-xl bg-surface px-3 py-1 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent lg:min-h-[71px] lg:gap-4">
+            <img src="assets/images/perks/perk-tradein.svg" alt="" width="63" height="63" class="size-[43px] shrink-0 rounded-md object-cover lg:size-[63px]">
+            <span class="flex min-w-0 flex-1 items-center justify-between gap-2">
+              <span class="flex flex-col gap-1.5 text-xs sm:text-sm lg:text-xl">
+                <span>Trade-In</span>
+                <span class="font-medium lg:text-xl lg:leading-7">- 116 100 ₽</span>
+              </span>
+              <input type="checkbox" name="perk" value="tradein" class="peer sr-only" tabindex="-1">
+              <span class="perk-toggle" aria-hidden="true"></span>
+            </span>
+          </label>
+        </div>
+      </fieldset>
+    </section>
